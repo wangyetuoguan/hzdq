@@ -1,0 +1,17 @@
+{
+  "name": "friends-council-cert-system",
+  "version": "1.0.0",
+  "description": "群友理事会证件申领系统 - 支持邮件发送",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "nodemailer": "^6.9.3"
+  },
+  "keywords": ["certificate", "nodejs", "express", "sqlite"],
+  "author": "群友理事会",
+  "license": "MIT"
+}
